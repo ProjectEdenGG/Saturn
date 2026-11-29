@@ -1,0 +1,7 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "projecteden/events/christmas/snow_stair_inner"
+	},
+	"oversized_in_gui": true
+}
