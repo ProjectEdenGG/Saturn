@@ -583,5 +583,10 @@
 		"sounds": [
 			{ "name": "custom/ambient/birds/wren_1" }
 		]
+	},
+	"custom.events.christmas_chaos.horns_corrupted": {
+		"sounds": [
+			{ "name": "custom/events/christmas_chaos/horns_corrupted" }
+		]
 	}
 } 
