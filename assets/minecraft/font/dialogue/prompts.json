@@ -6,6 +6,13 @@
       "height": 46,
       "ascent": 10,
       "chars": ["\uE000\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/themes/christmas/prompt.png",
+      "height": 46,
+      "ascent": 10,
+      "chars": ["\uE002\uE003"]
     }
   ]
 }

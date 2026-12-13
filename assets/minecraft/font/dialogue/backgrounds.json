@@ -6,6 +6,13 @@
       "height": 96,
       "ascent": 76,
       "chars": ["\uE000\uE001\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/themes/christmas/background.png",
+      "height": 96,
+      "ascent": 76,
+      "chars": ["\uE003\uE004\uE005"]
     }
   ]
 }
