@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/characters/test/default.png",
+      "height": 56,
+      "ascent": 0,
+      "chars": ["\uE000"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/characters/test/angry.png",
+      "height": 56,
+      "ascent": 0,
+      "chars": ["\uE001"]
+    }
+  ]
+}

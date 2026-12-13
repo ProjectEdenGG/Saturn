@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/themes/default/shift.png",
+      "height": 10,
+      "ascent": -64,
+      "chars": ["\uE000"]
+    }
+  ]
+}

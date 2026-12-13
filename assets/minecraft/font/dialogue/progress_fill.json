@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/dialogue/themes/default/progress_fill.png",
+      "height": 2,
+      "ascent": -60,
+      "chars": ["\uE000"]
+    }
+  ]
+}
