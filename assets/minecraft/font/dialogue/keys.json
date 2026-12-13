@@ -4,14 +4,14 @@
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/default/shift.png",
       "height": 10,
-      "ascent": -8,
+      "ascent": -7,
       "chars": ["\uE000"]
     },
     {
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/christmas/shift.png",
       "height": 10,
-      "ascent": -8,
+      "ascent": -7,
       "chars": ["\uE001"]
     }
   ]
