@@ -19,10 +19,20 @@
       ]
     },
     {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/ui/pill_punctuation.png",
+      "height": 5,
+      "ascent": -51,
+      "chars": [
+        "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+      ]
+    },
+    {
       "type": "space",
       "advances": {
         " ": 5,
-        "\ue003": -1
+        "\ue003": -1,
+        "\ue004": 1
       }
     }
   ]
