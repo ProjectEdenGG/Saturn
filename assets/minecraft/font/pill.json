@@ -1,0 +1,29 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/ui/pill.png",
+      "height": 13,
+      "ascent": -47,
+      "chars": [
+        "\ue000\ue001\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:projecteden/ui/pill_text.png",
+      "height": 5,
+      "ascent": -51,
+      "chars": [
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        " ": 5,
+        "\ue003": -1
+      }
+    }
+  ]
+}
