@@ -4,7 +4,7 @@
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/default/shift.png",
       "height": 10,
-      "ascent": -64,
+      "ascent": -8,
       "chars": ["\uE000"]
     }
   ]

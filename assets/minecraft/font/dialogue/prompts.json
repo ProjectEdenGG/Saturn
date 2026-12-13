@@ -4,8 +4,8 @@
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/default/prompt.png",
       "height": 46,
-      "ascent": -46,
-      "chars": ["\uE000"]
+      "ascent": 10,
+      "chars": ["\uE000\uE001"]
     }
   ]
 }

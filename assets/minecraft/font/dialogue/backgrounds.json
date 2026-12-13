@@ -4,8 +4,8 @@
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/default/background.png",
       "height": 96,
-      "ascent": 20,
-      "chars": ["\uE000"]
+      "ascent": 76,
+      "chars": ["\uE000\uE001\uE002"]
     }
   ]
 }

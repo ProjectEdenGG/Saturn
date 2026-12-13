@@ -2,9 +2,9 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "minecraft:projecteden/dialogue/themes/default/nameplate.png",
-      "height": 48,
-      "ascent": 28,
+      "file": "minecraft:font/dialogue/themes/default/nameplate.png",
+      "height": 84,
+      "ascent": 84,
       "chars": ["\uE000"]
     }
   ]

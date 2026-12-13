@@ -4,7 +4,7 @@
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/themes/default/progress_fill.png",
       "height": 2,
-      "ascent": -60,
+      "ascent": -4,
       "chars": ["\uE000"]
     }
   ]
