@@ -2,16 +2,16 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "minecraft:projecteden/dialogue/characters/test/default.png",
-      "height": 56,
-      "ascent": 56,
+      "file": "minecraft:font/dialogue/characters/test/default.png",
+      "height": 64,
+      "ascent": 64,
       "chars": ["\uE000"]
     },
     {
       "type": "bitmap",
-      "file": "minecraft:projecteden/dialogue/characters/test/angry.png",
-      "height": 56,
-      "ascent": 56,
+      "file": "minecraft:font/dialogue/characters/test/angry.png",
+      "height": 64,
+      "ascent": 64,
       "chars": ["\uE001"]
     }
   ]

@@ -3,15 +3,15 @@
     {
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/borders/default.png",
-      "height": 96,
-      "ascent": 76,
+      "height": 104,
+      "ascent": 80,
       "chars": ["\uE000"]
     },
     {
       "type": "bitmap",
       "file": "minecraft:projecteden/dialogue/borders/gold.png",
-      "height": 96,
-      "ascent": 76,
+      "height": 104,
+      "ascent": 80,
       "chars": ["\uE001"]
     }
   ]
