@@ -62,6 +62,90 @@
       "height": 64,
       "ascent": 60,
       "chars": ["\uE008"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/default.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE009"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/laughing.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/confused.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/angry.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/sad.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/santa/smug.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/default.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE00F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/laughing.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE010"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/confused.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE011"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/angry.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE012"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/sad.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE013"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/dialogue/characters/christmas26/krampus/smug.png",
+      "height": 64,
+      "ascent": 60,
+      "chars": ["\uE014"]
     }
   ]
 }
